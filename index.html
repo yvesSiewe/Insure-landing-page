@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en" class="">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Karla:ital,wght@0,200..800;1,200..800&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <title>Frontend Mentor | Insure landing page</title>
+  <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+  <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+  <style>
+    h2, h3 {
+      font-family: 'DM Serif Display', serif;
+    }
+    .find{
+      background-image: url('./images/bg-pattern-how-we-work-mobile.svg');
+      background-repeat: no-repeat;
+      background-position: top right;
+      background-size: auto;
+    }
+    .plan{
+      background-image: url('./images/bg-pattern-intro-left-mobile.svg'), url('./images/bg-pattern-intro-right-mobile.svg');
+      background-position: center left, right bottom;
+      background-size: 15rem;
+      background-repeat: no-repeat, no-repeat;
+    }
+    .foot{
+      background-image: url('./images/bg-pattern-footer-mobile.svg');
+      background-repeat: no-repeat;
+      background-size: 25em;
+    }
+  </style>
+</head>
+<body class="font-[Karla]">
+  <header class="">
+    <nav class="flex justify-between w-full px-[10vw] py-[5vw] bg-white">
+      <img src="./images/logo.svg" alt="">
+      <div class="nav-links py-5 md:py-0 md:static absolute flex flex-col  md:flex-row items-center md:gap-[2vw] gap-6 md:min-h-fit min-h-[60vh] left-0 top-[500%] md:w-auto w-full">
+        <ul class="flex md:flex-row flex-col items-center md:gap-[2vw] gap-6 ">
+          <li><a href="#" class="link hover:text-gray-400">How we work</a></li>
+          <li><a href="#" class="link">Account</a></li>
+          <li><a href="#" class="link">Blog</a></li>
+        </ul>
+        <button>View plans</button>
+      </div>
+      <ion-icon onclick="onToggleMenu(this)" name="menu" class="text-3xl cursor-pointer md:hidden"></ion-icon>
+    </nav>
+    <div class="bg-[hsl(256,26%,20%)] text-white plan">
+      <div>
+        <img src="./images/image-intro-mobile.jpg" class="w-full" alt="">
+      </div>
+      <div class="flex items-center justify-center h-[80vh] py-[20vw] px-[6vw] bg-[hsl(216, 30%, 68%)]">
+        <section class="flex flex-col gap-12 items-center justify-center">
+          <h2 class="text-center font-medium text-[12vw] text-5xl">Humanizing your insurance.</h2>
+          <p class="text-center text-[4.5vw]   ">
+            Get your life insurance coverage easier and faster. We blend our expertise 
+            and technology to help you find the plan that’s right for you. Ensure you 
+            and your loved ones are protected.
+          </p>
+          <button class="border-2 border-solid border-white m-auto px-5 py-2">VIEW PLANS</button>
+        </section>
+      </div>
+    </div>
+  </header>
+  <main class="py-[20vw] flex flex-col items-center gap-16 px-6">
+    <h2 class="text-center font-semibold text-[10vw] text-3xl font-serif">We’re different</h2>
+    <section class="flex items-center justify-center">  
+      <div class="flex flex-col items-center justify-center gap-12">
+        <div class="flex flex-col items-center gap-6">
+          <img src="./images/icon-snappy-process.svg" alt="">
+          <div class="flex flex-col items-center gap-3">
+            <h3 class="text-center font-karla font-medium text-[6vw]">Snappy Process</h3>
+            <p class="text-center">
+              Our application process can be completed in minutes, not hours. Don’t get 
+             stuck filling in tedious forms.
+            </p>
+          </div>
+        </div>
+        <div class="flex flex-col items-center gap-6">
+          <img src="./images/icon-affordable-prices.svg" alt="">
+          <div class="flex flex-col items-center gap-3">
+            <h3 class="text-center font-karla font-medium text-[6vw]">Affordable Prices</h3>
+            <p class="text-center">
+              We don’t want you worrying about high monthly costs. Our prices may be low, 
+              but we still offer the best coverage possible.
+            </p>
+          </div>
+        </div>
+        <div class="flex flex-col items-center gap-6">
+          <img src="./images/icon-people-first.svg" alt="">
+          <div class="flex flex-col items-center gap-3">
+            <h3 class="text-center font-karla font-medium text-[6vw]">People First</h3>
+            <p class="text-center">
+              Our plans aren’t full of conditions and clauses to prevent payouts. We make 
+              sure you’re covered when you need it.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <div class="flex find items-center justify-center w-full bg-[hsl(256,26%,20%)] text-white">
+      <div class="flex flex-col py-20 px-10 gap-10 items-center justify-center">
+        <h2 class="font-medium text-center text-[10vw]">Find out more about how we work</h2>
+        <button class="border-2 border-solid border-white m-auto px-5 py-2">HOW WE WORK</button>
+      </div>
+    </div>
+  </main>
+  <footer>
+    <div class="flex flex-col items-center justify-center">
+      <div class="foot w-full flex py-[20vw] flex-col items-center justify-center gap-10">
+        <img src="./images/logo.svg" alt="">
+        <div class="flex gap-5">
+          <img src="./images/icon-facebook.svg" alt="faceboock-logo">
+          <img src="./images/icon-twitter.svg" alt="twitter-logo">
+          <img src="./images/icon-pinterest.svg" alt="icon-pinterest">
+          <img src="./images/icon-instagram.svg" alt="icon-instagram">
+        </div>
+      </div>
+      <div class="flex flex-col gap-10">
+        <div class="flex flex-col gap-5">
+          <h3 class="text-center text-xl text-[hsl(273,4%,51%)]">Our company</h3>
+          <ul class="flex flex-col gap-2">
+            <li class="text-center text-lg text-[hsl(256,26%,20%)">How we work</li>
+            <li class="text-center text-lg text-[hsl(256,26%,20%)"> Why Insure?</li>
+            <li class="text-center text-lg text-[hsl(256,26%,20%)">View plans</li>
+            <li class="text-center text-lg text-[hsl(256,26%,20%)">Reviews</li>
+          </ul>
+        </div>
+        <div class="flex flex-col gap-5">
+          <h3 class="text-center text-xl text-[hsl(273,4%,51%)]">Help me</h3>
+          <ul class="flex flex-col gap-2">
+            <li class="text-center text-lg text-[hsl(256,26%,20%)">FAQ</li>
+            <li class="text-center text-lg text-[hsl(256,26%,20%)">Terms of use</li>
+            <li class="text-center text-lg text-[hsl(256,26%,20%)">  Privacy policy</li>
+            <li class="text-center text-lg text-[hsl(256,26%,20%)">Cookies</li>
+          </ul>
+        </div>
+        <div class="flex flex-col gap-5">
+          <h3 class="text-center text-xl text-[hsl(273,4%,51%)]">Contact</h3>
+          <ul class="flex flex-col gap-2">
+            <li class="text-center text-lg text-[hsl(256,26%,20%)">Sales</li>
+            <li class="text-center text-lg text-[hsl(256,26%,20%)">Support</li>
+            <li class="text-center text-lg text-[hsl(256,26%,20%)">Live chat</li>
+          </ul>
+        </div>
+        <div class="flex flex-col gap-5">
+          <h3 class="text-center text-xl text-[hsl(273,4%,51%)]">Others</h3>
+          <ul class="flex flex-col gap-2">
+            <li class="text-center text-lg text-[hsl(256,26%,20%)]">Careers</li>
+            <li class="text-center text-lg text-[hsl(256,26%,20%)">Press</li>
+            <li class="text-center text-lg text-[hsl(256,26%,20%)">Licenses</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </footer>
+  <!-- 
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  How we work
+
+  
+
+ 
+
+  
+
+  
+
+  
+
+  
+  <div class="attribution">
+    Challenge by <a href="https://www.frontendmentor.io?ref=challenge" target="_blank">Frontend Mentor</a>. 
+    Coded by <a href="#">Your Name Here</a>.
+  </div> -->
+  <script>
+    const navLink = document.querySelector('.nav-links')
+    function onToggleMenu(e){
+      e.name = e.name === 'menu' ? 'close' : 'menu'
+      navLink.classList.toggle('top-[9%]')
+    }
+  </script>
+</body>
+</html>
